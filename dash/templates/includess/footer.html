@@ -1,0 +1,421 @@
+{%load static%}
+<style>
+  a {
+    color: var(--accent-color);
+    text-decoration: none;
+    transition: 0.3s;
+  }
+
+  a:hover {
+    color: #ffffff;
+    text-decoration: none;
+  }
+
+  /* New contact buttons */
+
+  .intercom {
+    padding: 12px;
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #050708;
+    color: #fcaf17;
+    z-index: 2;
+    box-shadow: 0 3px 16px 0 rgba(0, 0, 0, .24);
+    transition: .3s;
+    cursor: pointer
+  }
+
+  .intercom.active {
+    z-index: 10;
+    transition: .5s
+  }
+
+  .navPanel {
+    position: fixed;
+    bottom: -1000px;
+    right: -1000px;
+    width: 360px;
+    height: 360px;
+    background: rgba(0, 0, 0, .8);
+    border-radius: 50%;
+    z-index: 9;
+    cursor: pointer;
+    overflow: hidden;
+    transition: .5s;
+    background: #050708 !important
+  }
+
+  .navPanel.active {
+    bottom: -140px;
+    right: -140px;
+    transition: .5s
+  }
+
+  .navPanel .link {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    text-align: center
+  }
+
+  .navPanel .link1 {
+    left: 148px;
+    top: 18px
+  }
+
+  .navPanel .link2 {
+    left: 65px;
+    top: 52px
+  }
+
+  .navPanel .link3 {
+    left: 20px;
+    top: 132px
+  }
+
+  .navPanel .link figure {
+    padding: 15px;
+    background: #fff;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center
+  }
+
+  .navPanel .link figure img {
+    width: 100%
+  }
+
+  .navPanel .link span {
+    margin-top: 2px;
+    display: block;
+    font-size: 13px;
+    color: #fff
+  }
+
+  .intercomCloseBtn {
+    padding: 10px;
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #58bf93;
+    color: #111111;
+    z-index: 2;
+    opacity: 0;
+    box-shadow: 0 3px 16px 0 rgba(0, 0, 0, .24);
+    transition: .5s;
+    cursor: pointer
+  }
+
+  .intercomCloseBtn.active {
+    background: #fff
+  }
+
+  .intercom.active,
+  .intercomCloseBtn.active {
+    opacity: 1;
+    z-index: 10;
+    transition: .5s
+  }
+
+  /* livechat */
+  #close-chat {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+  }
+
+  #close-chat:hover {
+    color: #fcaf17;
+    /* Optional: Change color on hover */
+  }
+
+  #live-chat-icon {
+    position: fixed;
+    visibility: hidden;
+    bottom: 20px;
+    z-index: 5;
+    right: 20px;
+    background-color: #050708;
+    color: #fcaf17;
+    padding: 10px;
+    border-radius: 50%;
+    font-size: 20px;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  }
+
+  #live-chat-icon.active {
+    visibility: visible;
+    opacity: 1;
+    bottom: 120px;
+  }
+
+  #chat-container {
+    position: fixed;
+    z-index: 99999;
+    bottom: 80px;
+    right: 20px;
+    width: 400px;
+    height: 450px;
+    margin: 0;
+    background-color: #050708;
+    color: white;
+    padding: 10px;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+    display: none;
+  }
+
+  #chat-messages {
+    max-height: 326px;
+    overflow-y: auto;
+
+  }
+
+  #chat-container input {
+    width: 84%;
+    height: 38px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+
+  }
+
+  #chat-container input:focus {
+    outline: navy;
+
+  }
+
+  #searchInput {
+    margin-right: 10px;
+    margin-top: -8px;
+  }
+
+  @media (max-width:992px) {
+    #chat-container {
+      right: 10px;
+      width: 95%;
+
+    }
+
+    #chat-container input {
+      width: 81%;
+    }
+
+    #chat-container svg {
+      margin-top: -5px;
+    }
+
+    #searchInput {
+      margin-right: 10px;
+      margin-top: 20px;
+      width: 84%;
+    }
+
+
+  }
+
+  .svg-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .svg-button {
+    width: 20px;
+    height: 20px;
+  }
+
+  .person {
+    width: 30px;
+    height: 30px;
+  }
+
+  .whats-icon {
+    width: 50px;
+    height: 50px;
+  }
+
+  /* New contact buttons */
+</style>
+<footer id="footer" class="footer dark-background">
+
+  <div class="container footer-top">
+    <div class="row gy-4">
+      <div class="col-lg-6 col-md-6 footer-about">
+        <a href="#" class="logo d-flex align-items-center">
+          <span class="sitename">IMAT</span>
+        </a>
+        <div class="footer-contact pt-3">
+          <p>34/740 A, Amana Plaza,Metro Pillar NO:387,</p>
+          <p>Edappally Toll, Ernakulam, Kerala 682024</p>
+          <p class="mt-3"><strong>Phone:</strong> <span>+91 95 393 66 666</span></p>
+          <p><strong>Email:</strong> <span>info@imatglobal.com</span></p>
+        </div>
+        <div class="social-links d-flex mt-4">
+          <a href="https://x.com/imatglobal?mx=2"><i class="bi bi-twitter-x"></i></a>
+          <a href="https://www.facebook.com/Imatglobal"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.instagram.com/imatgloballearning/"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.linkedin.com/company/imat-global/"><i class="bi bi-linkedin"></i></a>
+          <a href="https://in.pinterest.com/imatglobal/_created/"><i class="bi bi-pinterest"></i></a>
+          <a href="https://api.whatsapp.com/send?phone=+91-9539366666&amp;text=Hello! 👋"><i
+              class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-3 footer-links">
+        <h4>Useful Links</h4>
+        <ul>
+          <li><i class="bi bi-chevron-right {% if request.resolver_match.url_name == 'home' %} active {% endif %}"></i>
+            <a href="{%url 'home'%}">Home</a></li>
+          <li><i class="bi bi-chevron-right"></i> <a href="{%url 'about'%}">About</a></li>
+          <li><i class="bi bi-chevron-right"></i> <a href="{%url 'course'%}">Courses</a></li>
+          <li><i class="bi bi-chevron-right"></i> <a href="{%url 'blog'%}">Blog</a></li>
+          <li><i class="bi bi-chevron-right"></i> <a href="{%url 'contact'%}">Contact</a></li>
+
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-3 footer-links">
+        <h4>Our Courses</h4>
+        <ul>
+          {%for i in courses%}
+          <li><i class="bi bi-chevron-right"></i> <a href="{%url 'detail' i.slug%}">{{i.title}}</a></li>
+          {%endfor%}
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="container copyright text-center mt-4">
+    <div class="footer-bottom dark-bg">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <!-- Copyright Area -->
+            <div
+              class="copyright-area d-flex flex-wrap justify-content-center justify-content-sm-between text-center py-4">
+              <!-- Copyright Left -->
+              <div class="copyright-left text-white-50">&copy; Copyright
+                <script>document.write(new Date().getFullYear())</script> IMAT Global All rights reserved.<a
+                  href="{%url 'privacy'%}"> Terms & Conditions </a>/<a href="{%url 'privacy'%}"> Privacy Policy
+                {% comment %} </a>/<a href="{%url 'django-sitemap'%}"> Sitemap </a> {% endcomment %}
+              </div>
+              <!-- Copyright Right -->
+              <!-- <div class="copyright-right text-white-50">Made with <i class="fas fa-heart color-2"></i> By <a
+                    class="text-white-50" href="https://www.imatglobal.com/webdesigning.html">IMAT WEB TEAM</a></div>
+              </div> -->
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="credits">
+
+        <a href="https://alkor.in/web-development-company-in-kochi">BY ALKOR CYBER SPACE</a>
+      </div>
+    </div>
+
+</footer>
+
+
+<!-- Countact us button section -->
+<div class="intercom scroll-top" id="scroll-top" onclick="toggleNavPanel()">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36.04 35.698">
+    <path id="get_in_touch" data-name="get in touch"
+      d="M13463.042,2664.2a8.5,8.5,0,1,1,8.5,8.5A8.509,8.509,0,0,1,13463.042,2664.2Zm5.7.72h2.437v2.521h1.735v-2.521h2.436v-1.678h-2.436v-2.52h-1.735v2.52h-2.437Zm-8.9,4.391a27.243,27.243,0,0,1-8.018-1.062,10.772,10.772,0,0,1-2.527-1.062v-2.162a7.1,7.1,0,0,0,4.879,2.28,5.348,5.348,0,0,0,2.205-.433,10.4,10.4,0,0,0,1.895-1.066l.058-.037.055-.037a3.369,3.369,0,0,0,.98-4.682l-1.965-3.031a3.444,3.444,0,0,0-2.872-1.573,3.308,3.308,0,0,0-1.889.592l-.081.037-1.336-2.087a8.551,8.551,0,0,1,6.57-3.109h4.723a8.383,8.383,0,0,1,5.906,2.429,11,11,0,0,0-6.391,14.963c-.545.027-1.082.041-1.6.041Zm-8.961-5.6a24.911,24.911,0,0,1-3.671-4.709,20.42,20.42,0,0,1-3.048-6.12,3.962,3.962,0,0,1,1.079-4.114,11.556,11.556,0,0,1,1.576-1.181,1.455,1.455,0,0,1,2.006.433l1.97,3.031a1.461,1.461,0,0,1-.434,2.006l-.9.551a1.034,1.034,0,0,0-.419.68,1.206,1.206,0,0,0,.183.934l2.28,3.542a1.275,1.275,0,0,0,1.042.558,1.2,1.2,0,0,0,.534-.125l.825-.552a1.356,1.356,0,0,1,.788-.264,1.5,1.5,0,0,1,1.218.7l1.966,3.031a1.449,1.449,0,0,1-.43,2.006,9.829,9.829,0,0,1-1.654.944,3.73,3.73,0,0,1-1.468.318A5.141,5.141,0,0,1,13450.88,2663.708Zm2.628-20.1a6.611,6.611,0,1,1,6.607,6.61A6.618,6.618,0,0,1,13453.508,2643.613Z"
+      transform="translate(-13444.001 -2636.999)" fill="#e32428"></path>
+  </svg>
+</div>
+
+<div class="navPanel ">
+
+  <a href="tel: +91 95 393 66 666" title="Call Us">
+    <div class="link link1">
+      <figure>
+        <svg stroke="currentColor" fill="#e32428" stroke-width="0" viewBox="0 0 16 16" font-size="22" height="1em"
+          width="1em" xmlns="http://www.w3.org/2000/svg">
+          <path fill-rule="evenodd"
+            d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z">
+
+          </path>
+        </svg>
+      </figure><span>Call Us</span>
+    </div>
+  </a>
+
+  <a href="mailto:info@imatglobal.com?subject=Enquiry&body=Hello, I would like to enquire about...">
+    <div class="link link2">
+      <figure>
+        <svg stroke="currentColor" fill="#123752" stroke-width="0" viewBox="0 0 24 24" font-size="22" height="1em"
+          width="1em" xmlns="http://www.w3.org/2000/svg">
+          <path fill-rule="evenodd" d="M23,20 L23,6 L12,15 L1,6 L1,20 L23,20 Z M12,12 L22,4 L2,4 L12,12 Z"></path>
+        </svg>
+      </figure>
+      <span>Mail Us</span>
+    </div>
+  </a>
+
+  <a href="https://api.whatsapp.com/send?phone=+91-9539366666&amp;text=Hello! 👋" target="_blank"
+    title="Whatsapp">
+    <div class="link link3">
+      <figure>
+        <svg stroke="currentColor" fill="#25d366" stroke-width="0" viewBox="0 0 512 512" font-size="22" height="1em"
+          width="1em" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M260.062 32C138.605 32 40.134 129.701 40.134 250.232c0 41.23 11.532 79.79 31.559 112.687L32 480l121.764-38.682c31.508 17.285 67.745 27.146 106.298 27.146C381.535 468.464 480 370.749 480 250.232 480 129.701 381.535 32 260.062 32zm109.362 301.11c-5.174 12.827-28.574 24.533-38.899 25.072-10.314.547-10.608 7.994-66.84-16.434-56.225-24.434-90.052-83.844-92.719-87.67-2.669-3.812-21.78-31.047-20.749-58.455 1.038-27.413 16.047-40.346 21.404-45.725 5.351-5.387 11.486-6.352 15.232-6.413 4.428-.072 7.296-.132 10.573-.011 3.274.124 8.192-.685 12.45 10.639 4.256 11.323 14.443 39.153 15.746 41.989 1.302 2.839 2.108 6.126.102 9.771-2.012 3.653-3.042 5.935-5.961 9.083-2.935 3.148-6.174 7.042-8.792 9.449-2.92 2.665-5.97 5.572-2.9 11.269 3.068 5.693 13.653 24.356 29.779 39.736 20.725 19.771 38.598 26.329 44.098 29.317 5.515 3.004 8.806 2.67 12.226-.929 3.404-3.599 14.639-15.746 18.596-21.169 3.955-5.438 7.661-4.373 12.742-2.329 5.078 2.052 32.157 16.556 37.673 19.551 5.51 2.989 9.193 4.529 10.51 6.9 1.317 2.38.901 13.531-4.271 26.359z">
+          </path>
+        </svg>
+      </figure>
+      <span>WhatsApp</span>
+    </div>
+  </a>
+
+  <div class="intercomCloseBtn " onclick="toggleNavPanel()">
+    <svg stroke="currentColor" fill="" stroke-width="0" viewBox="0 0 24 24" height="1em" width="1em"
+      xmlns="http://www.w3.org/2000/svg">
+      <path fill="none" stroke-width="2" d="M3,3 L21,21 M3,21 L21,3"></path>
+    </svg>
+  </div>
+
+</div>
+
+<script>
+
+  function toggleNavPanel() {
+    const navPanel = document.querySelector('.navPanel');
+    const intercom = document.querySelector('.intercom');
+    const closeButton = document.querySelector('.intercomCloseBtn');
+
+    // Toggle 'active' class for navPanel and close button
+    navPanel.classList.toggle('active');
+    closeButton.classList.toggle('active');
+
+    // Optionally hide the main intercom icon
+    intercom.classList.toggle('active');
+  }
+
+</script>
+<!-- Countact us button section -->

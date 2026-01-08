@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>{{blog.meta_title}}</title>
+  <meta name="description" content="{{blog.meta_description}}">
+  <meta name="keywords" content="{{blog.meta_keywords}}">
+
+  <!-- Favicons -->
+  <link href="{% static 'assets\img\imat_icon.jpg' %}" rel="icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;400;700&family=Raleway:wght@100;400;700&family=Inter:wght@100;400;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="{% static 'assets/vendor/bootstrap/css/bootstrap.min.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/bootstrap-icons/bootstrap-icons.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/glightbox/css/glightbox.min.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/aos/aos.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/swiper/swiper-bundle.min.css' %}" rel="stylesheet">
+
+  <!-- Canonical Tag -->
+  <link rel="canonical" href="{{ blog.canonical_url }}"   />
+
+  <!-- Main CSS File -->
+  <link href="{% static 'assets/css/main.css' %}" rel="stylesheet">
+
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body class="index-page">
+
+  <!-- NAV HEADER -->
+  {%include "includess/nav.html"%}
+
+  <main class="main">
+    <!-- Hero Section (Blog Detail Page Style) -->
+    <section id="hero-detail" class="hero-detail section dark-background">
+      <img src="{{blog.image.url}}" alt="{{blog.alt_text}}" class="full-width-image">
+      <div class="hero-text">
+        <h1 class="hero-title">Blog</h1>
+        <!-- <p class="hero-description">A brief description of the blog post content, outlining what the user can expect to read.</p> -->
+        <a href="{% url 'blog' %}" class="clr-red"><strong>Back To Blogs </strong></a>
+    </section>
+
+    <!-- Content Section -->
+    <section class="content-section">
+      <div class="container clr-white">
+        <h1 class="content-title">{{blog.heading}}</h1>
+        <p class="content-paragraph text">{{blog.description}}
+        </p>
+        <div class="content-paragraph clr-white text">{{blog.body|safe}} </div>
+      
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  {%include "includess/footer.html"%}
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="{% static 'assets/vendor/bootstrap/js/bootstrap.bundle.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/aos/aos.js' %}"></script>
+  <script src="{% static 'assets/vendor/glightbox/js/glightbox.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/swiper/swiper-bundle.min.js' %}"></script>
+  <script src="{% static 'assets/js/main.js' %}"></script>
+
+  <style>
+    /* Hero section */
+    #hero-detail {
+      position: relative;
+      height: 75vh;
+      /* Set fixed height for hero section */
+      width: 100%;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+    }
+
+    /* Full-width image styling */
+    .full-width-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Overlay for dark background */
+    .hero-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.4);
+      /* Semi-transparent dark overlay */
+      z-index: 1;
+    }
+
+    /* Text in the center of the hero section */
+    .hero-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 2;
+      color: white;
+      text-align: center;
+    }
+
+    .hero-title {
+      font-size: 3rem;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .hero-description {
+      font-size: 1.25rem;
+    }
+
+    /* Content section */
+    .content-section {
+      padding: 40px 20px;
+    }
+
+    .content-title {
+      font-size: 2rem;
+      font-weight: bold;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .content-paragraph {
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    /* Responsive Styling */
+    @media (max-width: 768px) {
+      .hero-title {
+        font-size: 2rem;
+      }
+
+      .hero-description {
+        font-size: 1rem;
+      }
+
+      .content-title {
+        font-size: 1.5rem;
+      }
+
+      .content-paragraph {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+
+</body>
+
+</html>

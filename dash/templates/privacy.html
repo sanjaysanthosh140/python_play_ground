@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title></title>
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+
+    <!-- Favicons -->
+    <link href="{% static 'assets\img\imat_icon.jpg' %}" rel="icon">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;400;700&family=Raleway:wght@100;400;700&family=Inter:wght@100;400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Vendor CSS Files -->
+    <link href="{% static 'assets/vendor/bootstrap/css/bootstrap.min.css' %}" rel="stylesheet">
+    <link href="{% static 'assets/vendor/bootstrap-icons/bootstrap-icons.css' %}" rel="stylesheet">
+    <link href="{% static 'assets/vendor/glightbox/css/glightbox.min.css' %}" rel="stylesheet">
+    <link href="{% static 'assets/vendor/aos/aos.css' %}" rel="stylesheet">
+    <link href="{% static 'assets/vendor/swiper/swiper-bundle.min.css' %}" rel="stylesheet">
+
+    <!-- Main CSS File -->
+    <link href="{% static 'assets/css/main.css' %}" rel="stylesheet">
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body class="index-page">
+
+  <!-- NAV HEADER -->
+  {%include "includess/nav.html"%}
+
+    <main class="main">
+        <!-- Hero Section (Blog Detail Page Style) -->
+        <section id="hero-detail" class="hero-detail section dark-background">
+            <img src="{% static 'assets/img/imat-image.png' %}" alt="" class="full-width-image">
+
+            <!-- <p class="hero-description">A brief description of the blog post content, outlining what the user can expect to read.</p> -->
+            <!-- <a href="{% url 'home' %}" class="clr-red"><strong>Back To Home</strong></a> -->
+        </section>
+
+        <!-- Content Section -->
+        <section class="content-section">
+            <div class="container">
+                <h1 class="hero-title text-center mb-5">Privacy Policy and Terms & Conditions</h1>
+                <hr>
+                <h2>Privacy Policy</h2>
+
+                <p>Imat Global ("Company," "we," "us," or "our") respects your privacy and is committed to protecting
+                    your personal data. This policy explains how we collect, use, store, and safeguard your information
+                    when you access or use our services.</p>
+
+                <h3>1. Information We Collect</h3>
+                <p>We may collect personal information such as your full name, email address, and phone number. This
+                    data is used to contact or identify you while using our services.</p>
+
+                <h3>2. How We Use Your Information</h3>
+                <p>We use the information we collect to provide and improve our services, communicate with you, and
+                    ensure a smooth user experience. We may also use your information for marketing and promotional
+                    purposes with your consent.</p>
+
+                <h3>3. Data Security</h3>
+                <p>We take appropriate security measures to protect your personal data from unauthorized access,
+                    alteration, or destruction. However, no method of transmission over the internet is completely
+                    secure, so we cannot guarantee absolute security.</p>
+
+                <h3>4. Sharing Your Information</h3>
+                <p>We do not sell, trade, or rent your personal information to third parties. We may share your
+                    information with trusted partners who assist us in operating our website and delivering services to
+                    you, as long as they agree to keep this information confidential.</p>
+
+                <h3>5. Your Rights</h3>
+                <p>You have the right to access, correct, or delete your personal information. You can also withdraw
+                    your consent to our processing of your data at any time.</p>
+
+                <h3>6. Changes to This Privacy Policy</h3>
+                <p>We may update our Privacy Policy from time to time. Any changes will be posted on this page, and the
+                    "Effective Date" will be updated accordingly.</p>
+
+                <h3>7. Children’s Privacy</h3>
+                <p>Our services are not intended for users under the age of 13. If we discover that a child has provided
+                    personal data, we will take immediate steps to delete it.</p>
+
+                <h3>8. External Links</h3>
+                <p>Our website may contain links to third-party sites, which we do not control. We are not responsible
+                    for their privacy practices and recommend reviewing their policies before sharing data.</p>
+
+                <h3>9. Contact Us</h3>
+                <p>If you have questions or concerns about this Privacy Policy, please contact us:</p>
+                <ul>
+                    <li>Email: imatglobal@gmail.com</li>
+                    <li>Phone: +91 95 393 66 666</li>
+                </ul>
+
+                <hr>
+
+                <h2>Terms & Conditions</h2>
+
+                <p>Welcome to Imat Global.com. By using our platform, you agree to the following terms and conditions.
+                    Please read them carefully as they govern your access and use of our services, including any
+                    courses, resources, or features offered.</p>
+
+                <h3>1. Introduction</h3>
+                <p>This Agreement forms the basis of the relationship between Imat Global.com and you (the learner
+                    enrolled with Imat Global for any course). Through this enrollment, you will be subject to the terms
+                    of the Student Agreement in force for the academic year for which you have enrolled.</p>
+
+                <h3>2. Premises of Enrollment</h3>
+                <p>Your enrollment is subject to your submission of your official records to meet the minimum
+                    requirements of the course you are enrolled for and your agreement to the ‘no refund’ policy of
+                    Imat. Please note that you are given enrollment only after accepting the ‘No Refund’ policy of Imat
+                    when you complete the enrollment process online.</p>
+
+                <h3>3. Learning Environment</h3>
+                <p>The learning process cannot be successful without the commitment from both sides. This section
+                    narrates the commitment of Imat as well as the expectations of Imat from learners.</p>
+                <ul>
+                    <li>Imat shall ensure to:
+                        <ul>
+                            <li>Provide you with tuition and learning support appropriate to your program of study with
+                                reasonable care and skill.</li>
+                            <li>Provide clear information about your program and units of study and give guidance on
+                                what is likely to be required to complete them successfully.</li>
+                            <li>Encourage a professional and responsible learning environment and suitably support you
+                                academically.</li>
+                            <li>Communicate with you via your registered email address.</li>
+                            <li>Provide placement assistance to all eligible learners. Imat does not give placement
+                                assurance to any learner. However, Imat shall support every eligible learner by
+                                providing three interview chances to land a job pertinent to their program.</li>
+                        </ul>
+                    </li>
+                    <li>Imat requires all enrolled learners to:
+                        <ul>
+                            <li>Take responsibility for your learning and development, work hard and diligently,
+                                contribute effectively to your program, and respect the needs of your fellow students.
+                            </li>
+                            <li>Take an active interest in all aspects of your program and ensure you are aware of
+                                updated information.</li>
+                            <li>Attend educational activities (lectures, seminars, tutorials, laboratory classes, etc.)
+                                as defined in your program, subject to absence for medical or other agreed reasons.</li>
+                            <li>If the coursework requires an internship for completion, you are solely responsible for
+                                identifying the industrial location for the internship and making the necessary
+                                arrangements to conduct the internship.</li>
+                            <li>Make appropriate use of the resources available and comply with all Imat policies,
+                                including the ‘POL-011 Code of Conduct’.</li>
+                            <li>Act with academic integrity in all aspects of your studies, evidencing your independent
+                                thought, presenting accurate data, complying with ethical obligations, and referencing
+                                other people’s ideas.</li>
+                            <li>Undertake all assessment activities, including examinations, with integrity, refrain
+                                from unethical practices, including plagiarism, and submit by the required deadlines any
+                                work to be assessed as part of your program.</li>
+                            <li>Check your registered email account regularly and frequently both during and outside
+                                term time so that you are aware of relevant information in good time.</li>
+                            <li>Have met the entry requirements for the program for which you are registered and be able
+                                to evidence these qualifications at any time during your period of registration as
+                                required by Imat policies.</li>
+                            <li>Read and understand the documentation provided by Imat regarding the course work,
+                                assessments, and learning objectives of the program and what they mean for you.</li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <h3>4. Services and Payments</h3>
+                <p>The information provided by the user on this website shall be kept confidential and not shared with
+                    anyone. The data will neither be made accessible to third parties nor transferred in any form or
+                    manner unless required by law.</p>
+                <p>Imat Global.com may share your personal information with our bankers to clear the necessary fee
+                    payments. This information shall be strictly up to the legally permissible limit and not exceeding.
+                </p>
+                <p>The purpose of the online fee payment system is to provide flexibility and conform to its continuing
+                    students by offering an option to pay online using various payment methods.</p>
+                <p>It is the sole responsibility of the student to pick an online payment option. Imat Global.com does
+                    not recommend, prefer, or promote any particular method. If payment is made by means of a card that
+                    you do not personally own, the permission of the card owner must always be obtained to make payments
+                    using the card.</p>
+
+                <h3>5. No Warranty</h3>
+                <p>The information and materials contained in this site, including graphics, links, or other items, are
+                    provided as and are available based on Imat Global.com, which organizes and tries to provide
+                    information accurately and expressly disclaims liability for error or omission in this information
+                    and materials. No warranty of any kind, implied, express, or statutory shall be given by Imat
+                    Global.com and shall not be limited to the warranty of fitness for a particular purpose, and freedom
+                    from computer viruses is given in conjunction with the information and materials.</p>
+
+                <h3>6. Limitation of Liability</h3>
+                <p>In no event, Imat Global.com will be liable for any damage, direct or indirect losses, or expenses
+                    arising in connection with the site or use thereof, inability to use by any person, delay of
+                    operation or transaction, computer virus, etc.</p>
+
+                <h3>7. Security</h3>
+                <p>All payment details entered through this payment gateway are encrypted when the student, or third
+                    party making payment, enters them. The site is secure and uses 128-bit encryption to offer secure
+                    communications by encrypting all data to and from the site.</p>
+                <p>Imat Global.com shall not be liable for any failure by the student or third party making payment of
+                    fees to properly protect data from being seen on their screen by other persons or otherwise obtained
+                    by such other persons during the online payment processes or in respect of any omission to provide
+                    accurate information in the course of the online payment process.</p>
+
+                <h3>8. Governing Law</h3>
+                <p>These Terms & Conditions are subject to applicable laws and regulations. Any disputes will be subject
+                    to the exclusive jurisdiction of the courts in that jurisdiction.</p>
+
+                <h3>9. Contact Us</h3>
+                <p>If you have any questions or concerns about these Terms & Conditions, please contact us at:</p>
+                <p><strong>Email:</strong> imatglobal@gmail.com</p>
+                <p><strong>Phone:</strong> +91 95 393 66 666</p>
+        </section>
+
+
+
+
+    </main>
+
+      <!-- footer include -->
+    {%include "includess/footer.html"%}
+
+    <!-- Scroll Top -->
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+            class="bi bi-arrow-up-short"></i></a>
+
+    <!-- Vendor JS Files -->
+    <script src="{% static 'assets/vendor/bootstrap/js/bootstrap.bundle.min.js' %}"></script>
+    <script src="{% static 'assets/vendor/aos/aos.js' %}"></script>
+    <script src="{% static 'assets/vendor/glightbox/js/glightbox.min.js' %}"></script>
+    <script src="{% static 'assets/vendor/swiper/swiper-bundle.min.js' %}"></script>
+    <script src="{% static 'assets/js/main.js' %}"></script>
+
+    <style>
+        /* Hero section */
+        #hero-detail {
+            position: relative;
+            height: 75vh;
+            /* Set fixed height for hero section */
+            width: 100%;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0;
+        }
+
+        /* Full-width image styling */
+        .full-width-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Overlay for dark background */
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.4);
+            /* Semi-transparent dark overlay */
+            z-index: 1;
+        }
+
+        /* Text in the center of the hero section */
+        .hero-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 2;
+            color: white;
+            text-align: center;
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .hero-description {
+            font-size: 1.25rem;
+        }
+
+        /* Content section */
+        .content-section {
+            padding: 40px 20px;
+        }
+
+        .content-title {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .content-paragraph {
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        /* Responsive Styling */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+
+            .hero-description {
+                font-size: 1rem;
+            }
+
+            .content-title {
+                font-size: 1.5rem;
+            }
+
+            .content-paragraph {
+                font-size: 0.9rem;
+            }
+        }
+
+        h2{
+            font-weight: bold;
+            /* Increase boldness */
+            color: #ffffff;
+            text-align: center;
+            /* You can adjust this color as needed */
+        }
+
+        /* For p tags */
+        p,li {
+            color: #ffffff;
+            /* Set text color to white */
+        }
+    </style>
+
+</body>
+
+</html>

@@ -1,0 +1,294 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: row;
+    /* height: 100vh; */
+    background: #050708;
+    color: white;
+    padding-top: 80px; /* Space for fixed header */
+}
+
+.sidebar {
+    width: 25%;
+    background-color: #050708;
+    padding: 20px;
+    border-right: 2px solid #e32428;
+}
+
+.course-title {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.progress-bar {
+    height: 8px;
+    background: #333;
+    border-radius: 5px;
+    margin: 10px 0;
+    position: relative;
+}
+
+.progress-bar div {
+    height: 100%;
+    width: 0%;
+    background: #e32428;
+    transition: width 0.3s;
+}
+
+.progress-text {
+    position: absolute;
+    right: 10px;
+    top: -18px;
+    font-size: 12px;
+}
+
+.module {
+    background: #121212;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.module-title {
+    padding: 10px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.unit-list {
+    display: none;
+    padding: 10px;
+}
+
+.submodule-list {
+    padding: 10px;
+}
+
+.sub-modules {
+    text-align: justify;
+}
+
+.unit {
+    padding: 8px;
+    cursor: pointer;
+    border-bottom: 1px solid #333;
+    display: flex;
+    justify-content: space-between;
+}
+
+.unit.active {
+    background: #e32428;
+}
+
+.tick {
+    visibility: hidden;
+    color: green;
+}
+
+.unit.completed .tick {
+    visibility: visible;
+}
+
+.content {
+    flex: 1;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+iframe {
+    width: 80%;
+    max-width: 900px;
+    height: 500px;
+    border-radius: 10px;
+    border: none;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    margin-top: 10px;
+    justify-content: center;font-size: 20px;
+}
+
+.btn {
+    background: #e32428;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: white;
+    color: #e32428;
+}
+
+@media (max-width: 768px) {
+    body {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        text-align: center;
+        border-right: none;
+        border-bottom: 2px solid #e32428;
+    }
+
+    .content {
+        width: 100%;
+    }
+}
+
+/* Description Styling */
+#video-description {
+    font-size: 16px;
+    color: #ccc;
+    max-width: 80%;
+    text-align: justify;
+    margin-top: 10px;
+    line-height: 1.6;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+/* Task Button Container */
+#task-container {
+    display: flex;
+    justify-content: center;
+    /* margin-top: 15px; */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    #video-description {
+        max-width: 90%;
+        font-size: 14px;
+        text-align: justify;
+    }
+
+    #task-link {
+        padding: 5px 10px;
+        font-size: 12px;
+    }
+}
+
+
+.unit.locked {
+    opacity: 0.5; /* Grays out locked units */
+    cursor: not-allowed; /* Disables clicking on locked units */
+}
+
+.unit.completed {
+    color: #e32428; /* Optional: Style completed units */
+}
+
+.unit .tick-mark {
+    display: inline; /* Ensure the tick mark is visible for completed units */
+}
+
+
+.locked {
+    pointer-events: none;
+    opacity: 0.5;
+}
+
+
+.video-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    margin-top: 10px;
+    flex-wrap: wrap; /* Allows wrapping for mobile */
+}
+
+/* Video Name */
+#video-name {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 5px;
+}
+
+/* Buttons Container */
+#task-container {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto; /* Enables horizontal scrolling */
+    white-space: nowrap; /* Prevents buttons from wrapping */
+    /* padding: 10px 0; */
+    scrollbar-width: none; /* Hides scrollbar for Firefox */
+    -ms-overflow-style: none; /* Hides scrollbar for IE/Edge */
+}
+
+/* Hide scrollbar for WebKit browsers (Chrome, Safari) */
+#task-container::-webkit-scrollbar {
+    display: none;
+}
+
+/* Button Styling */
+.btn {
+    flex: 0 0 auto; /* Prevents buttons from shrinking */
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #222;
+    color: white;
+    padding: 10px 14px;
+    border: none;
+    cursor: pointer;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none; /* Remove underline for <a> */
+    transition: background 0.3s ease;
+    min-width: 70px; /* Ensures buttons are wide enough */
+    justify-content: center;
+}
+
+/* Button Hover Effect */
+.btn:hover {
+    background: #333;
+}
+
+/* ✅ Mobile View: Center Video Name & Place Buttons Below */
+@media (max-width: 768px) {
+    .video-info {
+        flex-direction: column;
+        align-items: center; /* Center everything */
+        width: 100%;
+        text-align: center;
+    }
+
+    #video-name {
+        text-align: center;
+        width: 100%;
+        margin-bottom: 10px;
+        font-size: 16px;
+    }
+
+    #task-container {
+        width: 100%;
+        overflow-x: auto;
+        justify-content: center;
+        gap: 5px;
+    }
+
+}

@@ -1,0 +1,65 @@
+/* Stylish Red-Black Split Background */
+.course-card {
+    background: linear-gradient(to right, #8B0000 50%, #000000 50%);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #FF0000;
+    box-shadow: 0 4px 10px rgba(255, 0, 0, 0.5);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Hover Animation - Zoom, Shadow, and Glow */
+.course-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(255, 0, 0, 0.8);
+}
+
+/* Pulse Effect - Subtle Red Glow */
+@keyframes pulse {
+    0% { box-shadow: 0 4px 10px rgba(255, 0, 0, 0.5); }
+    50% { box-shadow: 0 6px 20px rgba(255, 0, 0, 0.7); }
+    100% { box-shadow: 0 4px 10px rgba(255, 0, 0, 0.5); }
+}
+.course-card {
+    animation: pulse 2s infinite;
+}
+
+/* Moving Border Effect */
+@keyframes borderMove {
+    0% { border-color: #FF0000; }
+    50% { border-color: #ff4500; } /* Slightly brighter red */
+    100% { border-color: #FF0000; }
+}
+.course-card {
+    animation: borderMove 3s infinite;
+}
+
+/* Floating Effect - Slight Up and Down Motion */
+@keyframes floating {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-5px); }
+    100% { transform: translateY(0px); }
+}
+.course-card {
+    animation: floating 4s infinite ease-in-out;
+}
+
+/* Overlay Animation - Flashy Light on Hover */
+.course-card::before {
+    content: "";
+    position: absolute;
+    top: -100%;
+    left: -100%;
+    width: 200%;
+    height: 200%;
+    background: rgba(255, 255, 255, 0.1);
+    transform: rotate(45deg);
+    transition: all 0.5s ease-in-out;
+}
+.course-card:hover::before {
+    top: 100%;
+    left: 100%;
+}

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+
+{% load static %}
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <!-- Meta tilte -->
+  {%include "includess/meta.html"%}
+
+  <!-- Favicons -->
+  <link href="{% static 'assets\img\imat-fav.ico' %}" rel="icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="{% static 'assets/vendor/bootstrap/css/bootstrap.min.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/bootstrap-icons/bootstrap-icons.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/glightbox/css/glightbox.min.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/aos/aos.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/swiper/swiper-bundle.min.css' %}" rel="stylesheet">
+
+
+  <!-- Main CSS File -->
+  <link href="{%static 'assets/css/style.css'%}" rel="stylesheet">
+
+  <!-- font aswome cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <!-- ======================================================= -->
+
+
+</head>
+
+<body class="index-page">
+
+
+  <!-- NAV HEADER -->
+  {%include "includess/nav.html"%}
+  <main class="main">
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+      <img src="{% static 'assets\img\front_image\front_image.jpg' %}"
+        alt="{{ seo.alt_text }}"
+        data-aos="fade-in">
+      <div class="container d-flex flex-column align-items-center">
+        <!-- <h2 data-aos="fade-up" data-aos-delay="100">About US...</h2> -->
+      </div>
+
+    </section><!-- /Hero Section -->
+
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <!-- Section Title -->
+      <!-- <div class="container section-title" data-aos="fade-up">
+        <h2>About Us<br></h2>
+      </div> -->
+      <!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4 content">
+          <h1 class="text-center"> Leading Professional Training Institution In Kochi
+          </h1>
+          <div class="col-lg-6 position-relative align-self-start" data-aos="fade-up" data-aos-delay="100">
+            <img
+              src="https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=600"
+              class="img-fluid rounded-4" alt="">
+          </div>
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <p class="clr-white text">
+              IMAT Global is a leading professional training institution offering professional courses in kochi.
+              Recognized as the best IT training institute in Kochi, we offer courses that make our students technically
+              skilled and strongly rooted in today’s competitive technologies. As a language training institute, IMAT
+              helps you attain a professional-level mentorship in digital marketing and programming using python or
+              learn international languages such as IELTS and German. We are the best professional training institution
+              in kochi, our expertise and guidance help you find your true potential.
+              <br> IMAT Global not only teaches you the course, but we also empower change. Language is an important
+              tool for better job settlement, and we offer our trainees the best language skills they need to attain the
+              next level in their careers. We offer modern facilities, qualified instructors, and high levels of
+              practical training, and guide you to your successful journey.
+              We promise you that you will flourish financially. Join IMAT Global as your first step towards a better
+              future. Let us help you achieve your dream to become a best-in-class professional and upgrade with
+              numerous demanding skills.
+
+            </p>
+
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+
+
+    <!-- Features Section -->
+
+    <!-- /Features Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container">
+        <div class="container section-title" data-aos="fade-up">
+          <h2>Mission &amp; Vision</h2>
+        </div>
+        <div class="row gy-4">
+          <div class="col-lg-6 col-md-6 col-sm-6" data-aos="fade-up" data-aos-delay="250">
+            <div class="content ps-0 ps-lg-5">
+              <div class="col-lg" data-aos="fade-up">
+                <h3>Mission</h3>
+                <hr>
+
+                <p class="clr-white text">IMAT Global is the best training institute in kochi provides quality
+                  education. Our mission is to enhance a generation enriched with knowledge
+                  and practical experience as a result of engaging with real-world scenarios of competition and constant
+                  change.
+                </p>
+                <div class="mission-vission mt-4">
+                  <img src="{% static 'assets/img/about_us\target.png' %}" class="img-vision  rounded-4" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 col-md-6 col-sm-6" data-aos="fade-up" data-aos-delay="250">
+            <div class="content ps-0 ps-lg-5">
+              <div class="col-lg" data-aos="fade-up">
+                <h3>Vision</h3>
+                <hr>
+                <p class="clr-white text">Our vision is to build a generation of enlightened individuals who are not
+                  only learned but also capable of navigating through the unknown territory. We empower them with
+                  practical knowledge, which will enable them to deal with reality and have a better vision.</p>
+
+                <div class="mission-vission mt-4">
+                  <img src="{% static 'assets/img/about_us\opportunity.png' %}" class="img-vision  rounded-4" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Featured Services Section -->
+    <section id="featured-services" class="featured-services section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Why choose us?</h2>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+        <div class="row gy-4">
+
+          <!-- Service Item 1 -->
+          <div class="col-xl-4 col-md-6 d-flex" data-aos="fade-right" data-aos-delay="100">
+            <div class="service-item position-relative">
+              <h4><a class="stretched-link">Industry-Expert Trainers</a></h4>
+              <p>Our trainers are skilled and have a rich industrial experience, and they bring these exposures to the
+                classrooms to enlighten our students, helping them improve their confidence and attitude about the exam.
+              </p>
+            </div>
+          </div>
+
+          <!-- Service Item 2 -->
+          <div class="col-xl-4 col-md-6 d-flex" data-aos="fade-left" data-aos-delay="200">
+            <div class="service-item position-relative">
+              <h4><a class="stretched-link">Tailored Learning Solutions</a></h4>
+              <p>We provide you with a flexible schedule with classes being conducted online as well as in a traditional
+                classroom setting. Choose your course and customize your schedules to your needs.</p>
+            </div>
+          </div>
+
+          <!-- Service Item 3 -->
+          <div class="col-xl-4 col-md-6 d-flex" data-aos="fade-right" data-aos-delay="300">
+            <div class="service-item position-relative">
+              <h4><a class="stretched-link">Affordable Excellence</a></h4>
+              <p>Being established enables you to receive distinguished education services that are affordable for
+                everyone. Our courses are aimed at offering maximum returns at the slightest expense possible.</p>
+            </div>
+          </div>
+
+          <!-- Service Item 4 -->
+          <div class="col-xl-6 col-md-6 d-flex" data-aos="fade-left" data-aos-delay="400">
+            <div class="service-item position-relative">
+              <h4><a class="stretched-link">Proven Track Record</a></h4>
+              <p>Students excel in both skill development and language acquisition, standing out among their peers. Each
+                step is tracked and monitored. Be part of the group of learners who changed their career paths for a
+                better future.</p>
+            </div>
+          </div>
+
+          <!-- Service Item 5 -->
+          <div class="col-xl-6 col-md-6 d-flex" data-aos="fade-right" data-aos-delay="500">
+            <div class="service-item position-relative">
+              <h4><a class="stretched-link">Personalized Growth Plans</a></h4>
+              <p>Each scholar who needs guidance will be given preference during the program by our tutors, which is
+                designed to evaluate your abilities and areas for improvement as a student.</p>
+            </div>
+          </div>
+
+          <!-- Service Item 6 -->
+          <div class="col-xl-4 col-md-6 d-flex" data-aos="fade-left" data-aos-delay="600">
+            <div class="service-item position-relative">
+              <h4><a class="stretched-link">State-of-the-Art Resources</a></h4>
+              <p>Examine cutting-edge tools, technologies, and materials to enrich the learning process. To be
+                equivalent to global standards, using the following resources available.</p>
+            </div>
+          </div>
+
+          <!-- Service Item 7 -->
+          <div class="col-xl-4 col-md-6 d-flex" data-aos="fade-right" data-aos-delay="700">
+            <div class="service-item position-relative">
+              <h4><a class="stretched-link">Continuous Support</a></h4>
+              <p>We will be there for you all the time. Our support team is available 24/7 to assist you with any
+                challenges you may face. We make your trip as seamless and efficient as possible.</p>
+            </div>
+          </div>
+
+          <!-- Service Item 8 -->
+          <div class="col-xl-4 col-md-6 d-flex" data-aos="fade-left" data-aos-delay="800">
+            <div class="service-item position-relative">
+              <h4><a class="stretched-link">Global Perspective</a></h4>
+              <p>Prepare you for the opportunities worldwide through training that prepares you for a global workplace.
+                This will give you a competitive advantage in both local and international markets.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+    <!-- /Featured Services Section -->
+
+    <!-- Doctors Section -->
+    <section id="doctors" class="doctors section"><!--  light-background -->
+
+       <!-- Section Title -->
+       <div class="container section-title" data-aos="fade-up">
+        <h2>Program Certification</h2>
+        <p style="color: white;">Earn a prestigious certification from IMAT Global, a testment to your expertise, professional growth, and commitment to excellence.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+          <div class="col-lg-4 col-md-6  d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="100">
+            <div class="team-member">
+              <div class="member-img">
+                <img src="{% static 'assets/img/certificats\STED CERTIFICATE.jpg' %}" class="img-fluids" alt="">
+
+              </div>
+
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="100">
+            <div class="team-member">
+              <div class="member-img">
+                <img src="{% static 'assets/img/certificats\certificat-2.jpg' %}" class="img-fluids" alt="">
+
+              </div>
+
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="100">
+            <div class="team-member">
+              <div class="member-img">
+                <img src="{% static 'assets/img/certificats\certificat-1.jpg' %}" class="img-fluids" alt="">
+
+              </div>
+
+            </div>
+          </div><!-- End Team Member -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Doctors Section -->
+
+    <!-- Stats Section -->
+
+  </main>
+
+  {%include "includess/footer.html"%}
+<style>
+    .navPanel .link span {
+    margin-top: -15px;
+    display: block;
+    font-size: 13px;
+    color: #fff
+  }
+
+</style>
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+  <!-- Vendor JS Files -->
+  <script src="{% static 'assets/vendor/bootstrap/js/bootstrap.bundle.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/php-email-form/validate.js' %}"></script>
+  <script src="{% static 'assets/vendor/aos/aos.js' %}"></script>
+  <script src="{% static 'assets/vendor/glightbox/js/glightbox.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/purecounter/purecounter_vanilla.js' %}"></script>
+  <script src="{% static 'assets/vendor/swiper/swiper-bundle.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/imagesloaded/imagesloaded.pkgd.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/isotope-layout/isotope.pkgd.min.js' %}"></script>
+
+  <!-- Main JS File -->
+  <script src="{% static 'assets/js/main.js' %}"></script>
+
+
+</body>
+
+</html>

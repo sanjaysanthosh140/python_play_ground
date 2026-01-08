@@ -1,0 +1,69 @@
+
+    {% if seo %}
+    <title>{{ seo.meta_title }}</title>
+    <meta name="description" content="{{ seo.meta_description }}">
+    <meta name="keywords" content="{{ seo.meta_keywords }}">
+    {% else %}
+      {% if request.resolver_match.url_name == 'home' %}
+        <title>Professional Course & Language Training Institute—Imat Global</title>
+        <meta name="description" content="As the best professional course & language training institute, Imat Global offers programs designed to boost your career with the guidance of experts.">
+        <meta name="keywords" content="professional course, language training institute">
+      {% elif request.resolver_match.url_name == 'about' %}
+        <title>Professional Course & Language Training Institute | Imat Global</title>
+        <meta name="description" content="Imat Global offers professional courses like digital marketing, Python, and language training. Enroll in one of our top courses and take your career to the next level">
+        <meta name="keywords" content="professional course, language training institute, digital marketing course in Kochi, python course in Kochi">
+      {% elif request.resolver_match.url_name == 'blog' %}
+        <title>Language Training & Professional Course Blog | IMAT Global</title>
+        <meta name="description" content="Stay updated with trends and discover tips and advice on language training like IELTS, PTE, OET, digital marketing, and Python training from IMAT Global.">
+        <meta name="keywords" content="blog, language training, professional course">
+      {% elif request.resolver_match.url_name == 'contact' %}
+        <title>Contact IMAT Global for Language Training & Professional Courses</title>
+        <meta name="description" content="Contact IMAT Global for best language training and professional courses. Get in touch to learn more about programs and how we can help you achieve your goals.">
+        <meta name="keywords" content="contact, language training, professional courses">
+      {% elif request.resolver_match.url_name == 'python' %}
+        <title>Best Python Training Institute in Kochi | Imat Global</title>
+        <meta name="description" content="Imat Global offers the best Python training in Kochi with expert instructors and comprehensive courses. Join us and master Python programming for career success.">
+        <meta name="keywords" content="best python training institute in Kochi">
+      {% elif request.resolver_match.url_name == 'digital-marketing' %}
+        <title>Best Digital Marketing Training in Kochi—Imat Global</title>
+        <meta name="description" content="Our digital marketing training in Kochi can help you build practical skills in SEO, social media marketing, PPC, and more. Start your digital marketing career today.">
+        <meta name="keywords" content="digital marketing training in kochi, best digital marketing course in kochi">
+      {% elif request.resolver_match.url_name == 'flutter' %}
+        <title>Flutter Course in Kochi - Imat Global</title>
+        <meta name="description" content="Join Imat Global’s Flutter course in Kochi to build high-quality cross-platform apps with hands-on training and expert guidance.">
+        <meta name="keywords" content="Flutter Course in Kochi">
+      {% elif request.resolver_match.url_name == 'php' %}
+        <title>Best PHP Training Institute in Kochi—Imat Global</title>
+        <meta name="description" content="Become a job-ready PHP developer with Imat Global’s comprehensive training in Kochi covering Laravel, MySQL, and modern web development practices.">
+        <meta name="keywords" content="Best PHP Training Institute in Kochi">
+      {% elif request.resolver_match.url_name == 'ielts' %}
+        <title>Best IELTS Coaching Centre in Kochi | Imat Global</title>
+        <meta name="description" content="Want to excel in the IELTS test? Imat Global, the best IELTS coaching centre in Kochi with expert trainers, personalized guidance, and proven strategies, can help you.">
+        <meta name="keywords" content="Best IELTS Coaching Centre in Kochi">
+      {% elif request.resolver_match.url_name == 'german' %}
+        <title>German Language Institute in Kochi | German language training</title>
+        <meta name="description" content="Imat Global is the best German language institute in Kochi. We provide expert trainers & interactive classes to master German for study, work, or travel.">
+        <meta name="keywords" content="German Language Institute in Kochi">
+      {% elif request.resolver_match.url_name == 'oet' %}
+        <title>Best OET Coaching Centre in Kochi | Achieve Your Dream Score</title>
+        <meta name="description" content="Imat Global is the best OET coaching centre in Kochi. We offer top-notch training from expert trainers with personalized study plans and proven strategies.">
+        <meta name="keywords" content="Best OET Coaching Centre in Kochi">
+      {% elif request.resolver_match.url_name == 'pte' %}
+        <title>Best PTE Coaching Centre in Kochi | PTE training in Kochi</title>
+        <meta name="description" content="Looking for the best PTE coaching centre in Kochi? Imat Global offers expert trainers and customized training plans that help in achieving your desired score.">
+        <meta name="keywords" content="PTE coaching centre">
+      {% else %}
+        <title>IMAT Global</title>
+        <meta name="description" content="IMAT Global offers professional and language training courses in Kochi.">
+        <meta name="keywords" content="training institute, professional courses, language training">
+      {% endif %}
+    {% endif %}
+
+    <!-- Google analytics -->
+      {% if seo and request.resolver_match.url_name == 'home' %} {{ seo.google_analytics_code|safe }} {% endif %}
+
+  <!-- Canonical Tag -->
+  {% if seo and seo.canonical_url %}
+  <link rel="canonical" href="{{ seo.canonical_url }}" />
+  {% endif %}
+  

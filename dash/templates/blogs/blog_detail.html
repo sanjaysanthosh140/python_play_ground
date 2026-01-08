@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>{{ blog.meta_title|default:blog.heading }}</title>
+  <meta name="description" content="{{ blog.meta_description|default:blog.description }}">
+  <meta name="keywords" content="{{ blog.meta_keywords }}">
+
+  <!-- Canonical Tag -->
+  {% if blog.canonical_url %}
+    <link rel="canonical" href="{{ blog.canonical_url }}">
+  {% endif %}
+
+  <!-- Favicons -->
+  <link href="{% static 'assets/img/imat_icon.jpg' %}" rel="icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Raleway:wght@400;600;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="{% static 'assets/vendor/bootstrap/css/bootstrap.min.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/bootstrap-icons/bootstrap-icons.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/glightbox/css/glightbox.min.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/aos/aos.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/swiper/swiper-bundle.min.css' %}" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="{% static 'assets/css/main.css' %}" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body class="portfolio-details-page">
+
+  <!-- NAV HEADER -->
+  {% include "includess/nav.html" %}
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title dark-background" data-aos="fade">
+      <div class="container position-relative">
+        <h1>{{ blog.heading }}</h1>
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="{% url 'blog' %}">Back</a></li>
+            <li class="current">Blog Details</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+    <!-- End Page Title -->
+
+    <!-- Blog Details Section -->
+    <section id="portfolio-details" class="portfolio-details section">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row align-items-center">
+
+          <!-- Image Column -->
+          <div class="col-lg-6 mb-4">
+            <div class="portfolio-details-slider swiper init-swiper">
+              <div class="swiper-wrapper align-items-center">
+                <div class="swiper-slide">
+                  <img src="{{ blog.image.url }}" alt="{{ blog.alt_text }}" class="img-fluid rounded shadow">
+                </div>
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+          </div>
+
+          <!-- Description Column -->
+          <div class="col-lg-6">
+            <div class="portfolio-description" data-aos="fade-up" data-aos-delay="300">
+              <h2>{{ blog.heading }}</h2>
+              <p class="mt-3">{{ blog.description }}</p>
+              <div class="meta-info mt-3">
+                {% if blog.published_at %}
+                  <p><strong>Published on:</strong> {{ blog.published_at|date:"F j, Y" }}</p>
+                {% endif %}
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Full Body Content -->
+        <div class="row mt-5">
+          <div class="col-lg-12" data-aos="fade-up" data-aos-delay="400">
+            <div class="blog-body">
+              {{ blog.body|safe }}
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <!-- /Blog Details Section -->
+
+  </main>
+
+  <!-- footer -->
+  {% include "includess/footer.html" %}
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
+    <i class="bi bi-arrow-up-short"></i>
+  </a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="{% static 'assets/vendor/bootstrap/js/bootstrap.bundle.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/aos/aos.js' %}"></script>
+  <script src="{% static 'assets/vendor/glightbox/js/glightbox.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/swiper/swiper-bundle.min.js' %}"></script>
+  <script src="{% static 'assets/js/main.js' %}"></script>
+
+</body>
+</html>

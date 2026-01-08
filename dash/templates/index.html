@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ENPVLCMJGQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);} 
+    gtag('js', new Date());
+    gtag('config', 'G-ENPVLCMJGQ');
+  </script>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <!-- Meta tilte -->
+  {%include "includess/meta.html"%}
+
+  <!--mobile view icon-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+  <!-- Favicons -->
+  <link href="{% static 'assets\img\imat-fav.ico' %}" rel="icon">
+  <!-- <link href="{% static 'assets/img/apple-touch-icon.png' %}" rel="apple-touch-icon"> -->
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+
+  <!-- Vendor CSS Files -->
+  <link href="{% static 'assets/vendor/bootstrap/css/bootstrap.min.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/bootstrap-icons/bootstrap-icons.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/glightbox/css/glightbox.min.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/aos/aos.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/swiper/swiper-bundle.min.css' %}" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="{%static 'assets/css/main.css'%}" rel="stylesheet">
+
+  <!-- font aswome cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <!-- ======================================================= -->
+
+  <style>
+    /* Program Highlights: text alignment and pagination color */
+    #program-highlights .service-item p { text-align: justify; }
+    #program-highlights .service-item .d-flex { align-items: center; gap: .5rem; }
+    #program-highlights .service-item h3 { line-height: 1.2; margin: 0; }
+    /* Match red bordered card style */
+    #program-highlights .service-item {
+      border: 1px solid #e32428;
+      border-radius: 10px;
+      padding: 20px;
+    }
+    #program-highlights .service-item:hover {
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      transform: translateY(-2px);
+      transition: all .2s ease;
+    }
+  </style>
+
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="IMAT Global" />
+  <meta property="og:title" content="Professional Course & Language Training institute - Imat Global" />
+  <meta property="og:description"
+    content="As the best professional course & language training institute, Imat Global offers programs designed to boost your career with guidance of experts." />
+  <meta property="og:url" content="{{ request.build_absolute_uri }}" />
+  <meta property="og:image"
+    content="https://images.pexels.com/photos/380768/pexels-photo-380768.jpeg?auto=compress&cs=tinysrgb&w=600" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Professional Course & Language Training institute - Imat Global">
+  <meta name="twitter:description"
+    content="As the best professional course & language training institute, Imat Global offers programs designed to boost your career with guidance of experts.">
+  <meta name="twitter:image" content="https://imatglobal.in/static/img/study.avif">
+  <meta name="twitter:site" content="@YourTwitterHandle">
+  <meta name="twitter:creator" content="@YourTwitterHandle">
+
+</head>
+
+<body class="index-page">
+
+  <!-- NAV HEADER -->
+  {%include "includess/nav.html"%}
+
+  <main class="main">
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+      <img class="img-home" src="{% static 'assets\img\front_image\front_image1.jpg' %}"
+        alt="{{ seo.alt_text }}" data-aos="fade-in">
+
+      <div class="container d-flex flex-column align-items-center">
+        <!-- <h2 data-aos="fade-up" data-aos-delay="100">IMAT Global - Where Skills Meet Success!
+        </h2> -->
+
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container">
+        <!-- <div class="container section-title" data-aos="fade-up">
+          <h2>About</h2>
+          <p>About<br></p>
+        </div> -->
+        <div class="row gy-4">
+          <div class="col-lg-6 col-md-12" data-aos="fade-up" data-aos-delay="100">
+            <h1>Professional Course & Language Training institute</h1>
+            <img src="{% static 'assets\img\front_image\front_image.jpg' %}" class="img-fl rounded-4 mb-4"
+              alt="">
+            <p class="clr-white text">At IMAT Global our mission is to produce a generation prepared with both knowledge
+              and experience. On this ground, Education & Skill development remain our core organizational belief in the
+              present competitive world. But in the current and constantly evolving environment, it is not easy to stay
+              ahead without the right training. As one of the best professional course & language training institute, we
+              ensure to provide
+              students a wide portfolio of quality courses that are relevant to modern society and to the emerging new
+              world of the internet. Whether you want to master fast growing technologies, or want to acquire
+              professional certifications, or language competency for international jobs and study, our programs are
+              deliberately structured to ensure learners achieve the right knowledge for success. With our skilled
+              trainers, well-equipped practical sessions, and practical oriented courses, IMAT Global is autonomous in
+              providing quality education. Altogether, let’s create a future that is both better and smarter for you and
+              the world.</p>
+            <i class="bi bi-chevron-right clr-white"></i> <a class="clr-red" href="{%url 'about'%}">Know more</a>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="250">
+            <div class="content ps-0 ps-lg-5">
+              <div class="col-lg" data-aos="fade-up">
+                <h3>Why Choose IMAT Global?</h3>
+                <ul>
+                  <li>
+                    <h4>Experienced Faculty</h4><i class="bi bi-check-circle-fill"></i> <span>Learn and master from
+                      industry experts with years of experience.</span>
+                  </li>
+                  <li>
+                    <h4>Flexible Learning</h4><i class="bi bi-check-circle-fill"></i> <span>we provide online, offline
+                      or hybrid learning modes suited to your schedule.
+                  </li>
+                  <li>
+                    <h4>Hands-On Training</h4><i class="bi bi-check-circle-fill"></i> <span> Get real world experience
+                      through practical projects and case studies.
+                  </li>
+                  <li>
+                    <h4>Agency Based Internship</h4><i class="bi bi-check-circle-fill"></i> <span> Live Projects
+                      Gain hands-on experience by working on real-time projects
+                  </li>
+
+                </ul>
+
+
+                <div class="position-relative mt-4">
+                  <img src="{% static 'assets/img/imatlogo-course2.png' %}" class="img-fluid  rounded-4" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+    </section><!-- /About Section -->
+
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Our</h2>
+        <p>Courses<br></p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+          {%for i in courses%}
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item  position-relative">
+              <div class="rounded-image">
+                <img src="{{i.image.url}}" class="img-fluid mb-4" alt="">
+              </div>
+              <a href="{%url 'detail' i.slug%}" class="stretched-link">
+                <h3>{{i.title}}</h3>
+              </a>
+              <p class="clr-white text">{{i.description|truncatewords:27}} <a href="{%url 'detail' i.slug%}"></a></p>
+              <p class="clr-red">Know More</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          {%endfor%}
+
+
+        </div>
+
+      </div>
+
+    </section>
+    <!-- Course section end -->
+
+
+    <!-- Highlights Cards Carousel -->
+    <section id="program-highlights" class="section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Highlights</h2>
+        <p>Explore Our Top Programs</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row gy-4">
+          <!-- Digital Marketing -->
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="50">
+            <div class="service-item position-relative h-100">
+              <div class="d-flex justify-content-center align-items-center mb-3">
+                <i class="fa-solid fa-bullhorn me-2 clr-red" style="font-size:1.75rem;"></i>
+                <a href="{% url 'course' %}" class="stretched-link"><h3 class="m-0">Digital Marketing</h3></a>
+              </div>
+              <p class="clr-white text">Experience the forefront of the modern method of marketing and discover the knowledge to succeed in a world that is increasingly focusing on digital technologies, with the best digital marketing institute in Kochi.</p>
+            </div>
+          </div>
+
+          <!-- Python Django -->
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item position-relative h-100">
+              <div class="d-flex justify-content-center align-items-center mb-3">
+                <i class="fa-brands fa-python me-2 clr-red" style="font-size:1.75rem;"></i>
+                <a href="{% url 'course' %}" class="stretched-link"><h3 class="m-0">Python Django</h3></a>
+              </div>
+              <p class="clr-white text">Step into the world of software professions and unlock endless opportunities. Start with the basics of programming with IMAT Global, the best Python training institute in Kochi.</p>
+            </div>
+          </div>
+
+          <!-- German -->
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="150">
+            <div class="service-item position-relative h-100">
+              <div class="d-flex justify-content-center align-items-center mb-3">
+                <i class="fa-solid fa-language me-2 clr-red" style="font-size:1.75rem;"></i>
+                <a href="{% url 'course' %}" class="stretched-link"><h3 class="m-0">German</h3></a>
+              </div>
+              <p class="clr-white text">Unlock the doors to global opportunities with our complete German language training from the best German language institute in Kochi.</p>
+            </div>
+          </div>
+
+          <!-- IELTS -->
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item position-relative h-100">
+              <div class="d-flex justify-content-center align-items-center mb-3">
+                <i class="fa-solid fa-book-open me-2 clr-red" style="font-size:1.75rem;"></i>
+                <a href="{% url 'course' %}" class="stretched-link"><h3 class="m-0">IELTS</h3></a>
+              </div>
+              <p class="clr-white text">Prepare to explore your inner self and unlock the door for international chances with the best IELTS coaching centre in Kochi.</p>
+            </div>
+          </div>
+
+          <!-- OET -->
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="250">
+            <div class="service-item position-relative h-100">
+              <div class="d-flex justify-content-center align-items-center mb-3">
+                <i class="fa-solid fa-stethoscope me-2 clr-red" style="font-size:1.75rem;"></i>
+                <a href="{% url 'course' %}" class="stretched-link"><h3 class="m-0">OET</h3></a>
+              </div>
+              <p class="clr-white text">No matter where you are in your journey, from the first step to advancing in your international healthcare career, from the best OET coaching centre in Kochi.</p>
+            </div>
+          </div>
+
+          <!-- PTE -->
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item position-relative h-100">
+              <div class="d-flex justify-content-center align-items-center mb-3">
+                <i class="fa-solid fa-graduation-cap me-2 clr-red" style="font-size:1.75rem;"></i>
+                <a href="{% url 'course' %}" class="stretched-link"><h3 class="m-0">PTE</h3></a>
+              </div>
+              <p class="clr-white text">Uncover your untapped potential and take the first step toward a global career opportunity from the PTE coaching centre Kochi.</p>
+            </div>
+          </div>
+
+          <!-- Flutter -->
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="350">
+            <div class="service-item position-relative h-100">
+              <div class="d-flex justify-content-center align-items-center mb-3">
+                <i class="fa-solid fa-mobile-screen-button me-2 clr-red" style="font-size:1.75rem;"></i>
+                <a href="{% url 'course' %}" class="stretched-link"><h3 class="m-0">Flutter</h3></a>
+              </div>
+              <p class="clr-white text">No matter where you are in your journey of life, from your first step to the growth of your career as a Flutter developer, IMAT Global provides the best Flutter course in Kochi.</p>
+            </div>
+          </div>
+
+          <!-- PHP -->
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="service-item position-relative h-100">
+              <div class="d-flex justify-content-center align-items-center mb-3">
+                <i class="fa-solid fa-code me-2 clr-red" style="font-size:1.75rem;"></i>
+                <a href="{% url 'course' %}" class="stretched-link"><h3 class="m-0">PHP</h3></a>
+              </div>
+              <p class="clr-white text">At IMAT Global, we believe that proficiency in PHP is the secret to creating dynamic, high-performance web applications. We are best php training institute in kochi and we offer a learning path that suits beginners and experts alike.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Placement </h2>
+        <p>Success</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="swiper init-swiper" data-speed="600" data-delay="5000"
+          data-breakpoints="{ &quot;320&quot;: { &quot;slidesPerView&quot;: 1, &quot;spaceBetween&quot;: 40 }, &quot;1200&quot;: { &quot;slidesPerView&quot;: 3, &quot;spaceBetween&quot;: 40 } }">
+          <script type="application/json" class="swiper-config">
+          {
+            "loop": true,
+            "speed": 1000,
+            "autoplay": {
+              "delay": 2000
+            },
+            "slidesPerView": "auto",
+            "pagination": {
+              "el": ".swiper-pagination",
+              "type": "none",
+              "clickable": true
+            },
+            "breakpoints": {
+              "300": {
+                "slidesPerView": 1,
+                "spaceBetween": 40
+              },
+                "500": {
+                "slidesPerView": 1.5,
+                "spaceBetween": 20
+              },
+              "600": {
+                "slidesPerView": 1.5,
+                "spaceBetween": 10
+              },
+              "700": {
+                "slidesPerView": 2,
+                "spaceBetween": 10
+              },
+              "800": {
+                "slidesPerView": 2,
+                "spaceBetween": 20
+              },
+              "900": {
+                "slidesPerView":3,
+                "spaceBetween": 20
+              },
+              "1000": {
+                "slidesPerView":3,
+                "spaceBetween": 20
+              },
+              "1200": {
+                "slidesPerView": 3.5,
+                "spaceBetween": 10
+              },
+              "1300": {
+                "slidesPerView": 4,
+                "spaceBetween": 5
+              }
+            }
+          }
+        </script>
+          <div class="swiper-wrapper ">
+
+
+            <div class="swiper-slide p-1">
+              <div class="testimonial-item swipe p-3 ">
+
+                <img src="{% static 'assets\img\placement\hashir_aslam_placement.jpg' %}" class="test-img"
+                  alt="">
+
+              </div>
+            </div><!-- End testimonial item -->
+            <div class="swiper-slide p-1">
+              <div class="testimonial-item swipe p-3 ">
+
+                <img src="{% static 'assets\img\placement\ajmal_placement.jpg' %}" class="test-img" alt="">
+
+              </div>
+            </div><!-- End testimonial item -->
+            <div class="swiper-slide p-1">
+              <div class="testimonial-item swipe p-3 ">
+
+                <img src="{% static 'assets\img\placement\najeeb_placement.jpg' %}" class="test-img"
+                  alt="">
+
+              </div>
+            </div><!-- End testimonial item -->
+            <div class="swiper-slide p-1">
+              <div class="testimonial-item swipe p-3 ">
+
+                <img src="{% static 'assets\img\placement\britto_placement.jpg' %}" class="test-img"
+                  alt="">
+              </div>
+            </div><!-- End testimonial item -->
+            <div class="swiper-slide p-1">
+              <div class="testimonial-item swipe p-3 ">
+                <img src="{% static 'assets\img\placement\litto_k_paulose_placement.jpg' %}" class="test-img" alt="">
+              </div>
+            </div><!-- End testimonial item -->
+            <div class="swiper-slide p-1">
+              <div class="testimonial-item swipe p-3 ">
+                <img src="{% static 'assets\img\placement\joyal_placement.jpg' %}" class="test-img"
+                  alt="">
+
+              </div>
+            </div><!-- End testimonial item -->
+            <div class="swiper-slide p-1">
+              <div class="testimonial-item swipe p-3 ">
+                <img src="{% static 'assets\img\placement\shadiya_placement.jpg' %}" class="test-img" alt="">
+              </div>
+            </div><!-- End testimonial item -->
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section><!-- /Testimonials Section -->
+
+    <!-- interns =============================================================================================-->
+
+    <!-- Testimonials Section -->
+
+    <section id="testimonials" class="testimonials section review-background">
+      <img
+        src="{% static 'assets/img/google_review\front_image2.jpeg' %}"
+        class="testimonials-bg" alt="">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Customers</h2>
+        <p> loves us </p>
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <h3>We care about our customers and their Feedback.</h3>
+          <!-- <i class="bi bi-chevron-right clr-white"></i><a class="clr-red" href="#">Work with us</a> -->
+
+        </div>
+
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+                {
+                  "loop": true,
+                  "speed": 600,
+                  "autoplay": {
+                    "delay": 5000
+                  },
+                  "slidesPerView": "auto",
+                  "pagination": {
+                    "el": ".swiper-pagination",
+                    "type": "bullets",
+                    "clickable": true
+                  }
+                }
+              </script>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="{% static 'assets/img/google_review\nithin.png' %}" class="testimonial-img" alt="">
+                <h3>Nithin Martin</h3>
+                <h4>IMATGLOBAL Digital Marketing Student</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>From me Imat Global in Kochi is the best institute, and my journey here has been truly amazing.
+                    The academy offers a well-structured curriculum, expert mentorship, and hands-on training,
+                    making it the perfect place to learn digital marketing. When I started, I had no idea what digital
+                    marketing was,
+                    but after just three months, I became an expert in the field. Today, I proudly own a beautiful
+                    website,
+                    thanks to the incredible mentors who guided me. As my last class comes to an end, I feel sad that
+                    this journey is over,
+                    but I’m deeply grateful to Imat global for shaping me into the best digital marketer I can
+                    be.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="{% static 'assets/img/google_review\antony.png' %}" class="testimonial-img" alt="">
+                <h3>Antony Pavi</h3>
+                <h4>IMATGLOBAL Python Django Student</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>I recently completed the Python Django course at IMAT GLOBAL and had an amazing experience. The
+                    course was well-structured, and trainers are outstanding . She explained complex concepts clearly
+                    and provided hands-on guidance, making the learning process smooth and enjoyable.
+                    Thanks to the course, I now feel confident in working with Python Django. Highly recommend IMAT
+                    GLOBAL for anyone looking to learn python django.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="{% static 'assets/img/google_review\google_review.png' %}" class="testimonial-img" alt="">
+                <h3>Antony Cyriac</h3>
+                <h4>IMATGLOBAL Digital Marketing Student</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>IMAT Global’s digital marketing course was career changing for me. Their syllabus is practical
+                    and taught by experts. studying in imat helped me advancing my career in digital marketing. Highly
+                    recommend their courses to anyone looking to excel in this field!</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="{% static 'assets/img/google_review\hasna.png' %}" class="testimonial-img" alt="">
+                <h3>Hasna N B</h3>
+                <h4>IMATGLOBAL Student</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>They provided personalized guidance on course selection, study strategies, and even college
+                    applications. What stood out most was their in-depth knowledge of the education system and how they
+                    tailored everything to fit my unique learning style. The team was always responsive and
+                    professional, offering valuable insights that truly made a difference. If you're looking for a
+                    knowledgeable, dedicated team to guide you or your child through the educational journey, I highly
+                    recommend IMAT Global.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="{% static 'assets/img/google_review\shahul.jpeg' %}" class="testimonial-img" alt="">
+                <h3>Shahul Hameed</h3>
+                <h4>IMATGLOBAL Python Django Student</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>I have recently completed a Python Django course at IMAT Global. The classes were good. Our
+                    trainers are very good at explaining the concepts in a simpler way. I am satisfied in joining the
+                    course here.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section>
+    <!-- /Testimonials Section -->
+
+  </main>
+
+  <!-- footer include -->
+  {%include "includess/footer.html"%}
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="{% static 'assets/vendor/bootstrap/js/bootstrap.bundle.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/php-email-form/validate.js' %}"></script>
+  <script src="{% static 'assets/vendor/aos/aos.js' %}"></script>
+  <script src="{% static 'assets/vendor/glightbox/js/glightbox.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/purecounter/purecounter_vanilla.js' %}"></script>
+  <script src="{% static 'assets/vendor/swiper/swiper-bundle.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/imagesloaded/imagesloaded.pkgd.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/isotope-layout/isotope.pkgd.min.js' %}"></script>
+
+  <!-- Main JS File -->
+  <script src="{% static 'assets/js/main.js' %}"></script>
+
+</body>
+
+</html>

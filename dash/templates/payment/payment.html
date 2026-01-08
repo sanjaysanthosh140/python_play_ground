@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Professional Course & Language Training institute - Imat Global</title>
+  <meta name="description"
+    content=" As the best professional course & language training institute, Imat Global offers programs designed to boost your career with guidance of experts.">
+  <meta name="keywords" content="professional course, language training institute">
+<!--mobile view icon-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+  <!-- Favicons -->
+  <link href="{% static 'assets\img\imat_icon.jpg' %}" rel="icon">
+  <!-- <link href="{% static 'assets/img/apple-touch-icon.png' %}" rel="apple-touch-icon"> -->
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Canonical Tag -->
+  <link rel="canonical" href="{{ request.build_absolute_uri }}"   />
+
+  <!-- Vendor CSS Files -->
+  <link href="{% static 'assets/vendor/bootstrap/css/bootstrap.min.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/bootstrap-icons/bootstrap-icons.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/glightbox/css/glightbox.min.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/aos/aos.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/swiper/swiper-bundle.min.css' %}" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="{%static 'assets/css/main.css'%}" rel="stylesheet">
+
+  <!-- font aswome cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <!-- ======================================================= -->
+
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="IMAT Global" />
+  <meta property="og:title" content="Professional Course & Language Training institute - Imat Global" />
+  <meta property="og:description"
+    content="As the best professional course & language training institute, Imat Global offers programs designed to boost your career with guidance of experts." />
+  <meta property="og:url" content="{{ request.build_absolute_uri }}" />
+  <meta property="og:image"
+    content="https://images.pexels.com/photos/380768/pexels-photo-380768.jpeg?auto=compress&cs=tinysrgb&w=600" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Professional Course & Language Training institute - Imat Global">
+  <meta name="twitter:description"
+    content="As the best professional course & language training institute, Imat Global offers programs designed to boost your career with guidance of experts.">
+  <meta name="twitter:image" content="https://imatglobal.in/static/img/study.avif">
+  <meta name="twitter:site" content="@YourTwitterHandle">
+  <meta name="twitter:creator" content="@YourTwitterHandle">
+  <style>
+    body {
+        background: url('https://plus.unsplash.com/premium_photo-1681748777406-3892175ab78c?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'), linear-gradient(to right, rgba(0,0,0,0.8), rgba(0,0,0,0.8));
+        background-size: cover;
+        background-blend-mode: overlay;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+    }
+    .container {
+        max-width: 1200px;
+    }
+    .course-card, .payment-card {
+        transition: transform 0.3s, box-shadow 0.3s;
+        border-radius: 15px;
+        background-color: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        color: white;
+    }
+    .course-card:hover, .payment-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+    }
+    .card-header {
+        background-color: rgba(255, 0, 0, 0.9);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .price-tag {
+        font-size: 3rem;
+        font-weight: bold;
+        color: #ff0000;
+    }
+    .btn-primary {
+        background-color: #000;
+        border: none;
+    }
+    .btn-primary:hover {
+        background-color: #ff0000;
+    }
+    .list-group-item {
+        background: transparent;
+        border: none;
+        padding-left: 0;
+    }
+    .secure-payment {
+        font-size: 0.9rem;
+        /* color: #ff0000; */
+        color:white;
+    }
+    .secure-payment i {
+        /* color: #ff0000;/ */
+        color: white;
+    }
+    input.form-control {
+        background-color: rgba(0, 0, 0, 0.5);
+        color: white;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    input.form-control::placeholder {
+        color: rgba(255, 255, 255, 0.5);
+    }
+</style>
+</head>
+
+<body> 
+    
+  <!-- NAV HEADER -->
+  {%include "includess/nav.html"%}
+
+    <div class="container py-5">
+        <div class="row justify-content-center align-items-center g-4">
+             <!-- Course Details Card -->
+            <!-- <div class="col-12 col-md-8">
+                <div class="card course-card shadow-lg">
+                    <div class="card-header text-center py-4">
+                        <h3 class="mb-0">Course Details</h3>
+                    </div>
+                    <div class="card-body p-4">
+                        <h4 class="card-title text-center">Advanced Web Development Bootcamp</h4>
+                        <p class="card-text text-muted text-center">Master full-stack development with modern technologies</p>
+                        <hr>
+                        <h5 class="mb-3">Course Includes:</h5>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item"><i class="bi bi-check-circle-fill text-danger"></i> 40+ hours of video content</li>
+                            <li class="list-group-item"><i class="bi bi-check-circle-fill text-danger"></i> 10 real-world projects</li>
+                            <li class="list-group-item"><i class="bi bi-check-circle-fill text-danger"></i> Certificate of completion</li>
+                            <li class="list-group-item"><i class="bi bi-check-circle-fill text-danger"></i> Lifetime access</li>
+                            <li class="list-group-item"><i class="bi bi-check-circle-fill text-danger"></i> 24/7 support</li>
+                        </ul>
+                    </div>
+                </div>
+            </div> -->
+
+            <div class="col-12 col-md-4">
+                <!-- Payment Card -->
+                <div class="card payment-card shadow-lg">
+                    <div class="card-header text-center py-4">
+                        <h3 class="mb-0">Payment Summary</h3>
+                    </div>
+                    <div class="card-body p-4">
+                        <!-- <div class="text-center mb-4">
+                            <div class="price-tag">$299</div>
+                            <small class="text-light">one-time payment</small>
+                        </div> -->
+                        
+                        <form>
+                            <div class="mb-3">
+                                <label for="amount" class="form-label">Enter Your Amount:</label>
+                                <input type="text" class="form-control" id="amount" placeholder="₹2000">
+                            </div>
+                            
+                            <div class="d-grid">
+                                <button type="submit" class="btn btn-primary btn-lg">
+                                    Pay Now <i class="bi bi-arrow-right-circle ms-2"></i>
+                                </button>
+                            </div>
+                        </form>
+                        
+                        <div class="text-center mt-4 secure-payment">
+                            <i class="bi bi-lock-fill"></i> Secure payment processed by Stripe<br>
+                            256-bit SSL encryption
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS and Popper.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"></script>
+      <!-- Main JS File -->
+  <script src="{% static 'assets/js/main.js' %}"></script>
+</body>
+
+</html>

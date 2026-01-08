@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <!-- Meta tilte -->
+  {%include "includess/meta.html"%}
+
+  <!-- Favicons -->
+  <link href="{% static 'assets\img\imat_icon.jpg' %}" rel="icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="{% static 'assets/vendor/bootstrap/css/bootstrap.min.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/bootstrap-icons/bootstrap-icons.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/glightbox/css/glightbox.min.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/aos/aos.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/swiper/swiper-bundle.min.css' %}" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="{%static 'assets/css/main.css'%}" rel="stylesheet">
+
+  <!-- font aswome cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <!-- ======================================================= -->
+  <style>
+    a {
+      color: var(--accent-color);
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      color: #ffffff;
+      text-decoration: none;
+    }
+  </style>
+
+</head>
+
+<body class="index-page">
+
+  <!-- NAV HEADER -->
+  {%include "includess/nav.html"%}
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+      <img src="{% static 'assets/img/imat-image.png' %}" alt="{{ seo.alt_text }}" data-aos="fade-in">
+
+      <div class="container d-flex flex-column align-items-center">
+        <h1 data-aos="fade-up" data-aos-delay="100">Our Courses.</h1>
+        {% if messages %}
+        <script>
+          document.addEventListener("DOMContentLoaded", function () {
+            // {% for message in messages %}
+            // Swal.fire({
+            //   icon: "{% if message.tags == 'success' %}success{% elif message.tags == 'error' %}error{% endif %}",
+            //   title: "{% if message.tags == 'success' %}Success{% else %}Error{% endif %}",
+            //   text: "{{ message|escapejs }}",
+            //   confirmButtonColor: "#e32428"
+            // });
+            // {% endfor %}
+          });
+        </script>
+        {% endif %}
+
+      </div>
+
+    </section>
+    <!-- /Hero Section -->
+
+    <!-- ============================================================================================== -->
+
+    <!-- ============================================================================================== -->
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>CHECK</h2>
+        <p>OUR COURSE</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+            {%for c in courses%}
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <div class="portfolio-content h-100">
+                <div class="heading-wrapper">
+                  <h5>{{c.title}}</h5>
+                </div>
+                <img src="{{c.image.url}}" class="img-flu" alt="">
+                <div class="portfolio-info">
+                  <p class="text"><a href="{%url 'detail' c.slug%}">{{c.description|truncatewords:26}} <span
+                        class="clr-red">Know more</span></a>
+                  </p>
+                </div>
+              </div>
+            </div>
+            {%endfor%}
+
+
+          </div><!-- End Portfolio Container -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Portfolio Section -->
+
+
+    <!-- Services 2 Section ============================================================================-->
+    <section id="services-2" class="services-2 section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>What We</h2>
+        <p>Provide</p>
+      </div>
+      <!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item d-flex position-relative h-100">
+              <!-- <i class="bi bi-briefcase icon flex-shrink-0"></i> -->
+              <i class="mt-3 fa-regular fa-handshake icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title"><a class="stretched-link">100% Placement Assistance</a></h4>
+                <p class="description">We assure you of 100 percent placement assistance and consulting service to place
+                  you in the right
+                  job for your dream career once you complete the course successfully.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- End Service Item -->
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item d-flex position-relative h-100">
+              <i class="bi bi-card-checklist icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title"><a class="stretched-link">Fees EMI (Bajaj)</a></h4>
+                <p class="description">Bajaj EMI plans offer an opportunity for students to undertake
+                  educational courses with affordable monthly installments because the fees may be
+                  split into installment payments.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- End Service Item -->
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item d-flex position-relative h-100">
+              <!-- <i class="bi bi-bar-chart icon flex-shrink-0"></i> -->
+              <i class="mt-3 fa-solid fa-person-chalkboard  icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title"><a class="stretched-link">Educational Mentors</a></h4>
+                <p class="description"> We provide advice from experienced and skilled mentors who will
+                  guide you and contribute to your learning process toward the achievement of your
+                  desired career goal.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- End Service Item -->
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="service-item d-flex position-relative h-100">
+              <!-- <i class="bi bi-binoculars icon flex-shrink-0"></i> -->
+              <i class="mt-3 fa-solid fa-house-laptop icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title"><a class="stretched-link">Online / Offline / Recorded Classes</a></h4>
+                <p class="description">You can choose between online classes, which offer great
+                  convenience, and offline classes, which are more engaging and face-to-face best as
+                  your comfort.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- End Service Item -->
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="500">
+            <div class="service-item d-flex position-relative h-100">
+              <i class="bi bi-brightness-high icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title"><a class="stretched-link">Morning / Evening Classes</a></h4>
+                <p class="description">Regarding the arrangement of classes, you can attend a class
+                  either in the mornings or evenings.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- End Service Item -->
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="600">
+            <div class="service-item d-flex position-relative h-100">
+              <i class="mt-3 fa-regular fa-circle-check icon flex-shrink-0"></i>
+              <div>
+                <h4 class="title"><a class="stretched-link">Agency Based Internship</a></h4>
+                <p class="description">Learn by doing live projects in our internship. Get experience, improve skills,
+                  work in teams, and prepare for real jobs.</p>
+              </div>
+            </div>
+          </div>
+          <!-- End Service Item -->
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- /Services 2 Section -->
+
+    <!-- Testimonials Section -->
+
+    <section id="testimonials" class="testimonials section dark-background">
+      <img src="{% static 'assets/img/testimonials-bg.jpg' %}" class="testimonials-bg" alt="">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Get in Touch </h2>
+        <p> With Us </p>
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <h3>Have Questions? We're Here to Help</h3>
+        </div>
+      </div>
+
+      <!-- Enquiry Form (Positioned Inside the Image) -->
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row gy-4 d-flex justify-content-center">
+
+          <div class="col-lg-6">
+            <form action="{% url 'message' %}" method="post" class="custom-enquiry-form" data-aos="fade-up"
+              data-aos-delay="500">
+              {% csrf_token %}
+              <div class="row gy-4">
+
+                <!-- Name Field -->
+                <div class="col-md-6">
+                  <input type="text" name="name" class="form-control custom-input" placeholder="Your Name" required>
+                </div>
+
+                <!-- Contact Number Field -->
+                <div class="col-md-6">
+                  <input type="tel" name="phone" class="form-control custom-input" placeholder="Your Contact Number"
+                    required>
+                </div>
+
+                <!-- Email Field -->
+                <div class="col-md-12">
+                  <input type="email" class="form-control custom-input" name="email" placeholder="Your Email" required>
+                </div>
+
+                <!-- Course Dropdown Field -->
+                <!-- Course Dropdown Field -->
+                <div class="col-md-12">
+                  <select name="course" class="form-control custom-select" required>
+                    <option value="" disabled selected>Select Course</option>
+                    {% for c in courses %}
+                    <option value="{{ c.id }}">{{ c.title }}</option>
+                    {% endfor %}
+                  </select>
+                </div>
+
+                <!-- Message Field -->
+                <div class="col-md-12">
+                  <textarea class="form-control custom-textarea" name="message" rows="4" placeholder="Message"
+                    required></textarea>
+                </div>
+
+                <!-- ADD THIS inside your <form> before the submit button -->
+                {% comment %} <div class="col-md-12 text-center">
+                  <div class="g-recaptcha" data-sitekey="6Ld_YB8rAAAAAL2YK_62coG7aLeTfkGvEJTzl4Dz"></div>
+                </div> {% endcomment %}
+
+                <!-- Submit Button -->
+                <div class="col-md-12 text-center">
+                  <div class="loading" style="display:none;">Loading...</div>
+                  <div class="error-message" style="display:none;">There was an error.</div>
+                  <div class="sent-message" style="display:none;">Your message has been sent. Thank
+                    you!</div>
+                  <button type="submit" class="custom-button">Send Message</button>
+                </div>
+
+              </div>
+            </form>
+          </div>
+          <!-- End Contact Form -->
+
+        </div>
+      </div>
+
+
+
+
+    </section>
+
+    <!-- /Testimonials Section -->
+
+  </main>
+
+  {%include "includess/footer.html"%}
+
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="{% static 'assets/vendor/bootstrap/js/bootstrap.bundle.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/php-email-form/validate.js' %}"></script>
+  <script src="{% static 'assets/vendor/aos/aos.js' %}"></script>
+  <script src="{% static 'assets/vendor/glightbox/js/glightbox.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/purecounter/purecounter_vanilla.js' %}"></script>
+  <script src="{% static 'assets/vendor/swiper/swiper-bundle.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/imagesloaded/imagesloaded.pkgd.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/isotope-layout/isotope.pkgd.min.js' %}"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <!-- reCAPTCHA script -->
+  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+  <!-- Main JS File -->
+  <script src="{% static 'assets/js/main.js' %}"></script>
+
+
+</body>
+
+</html>

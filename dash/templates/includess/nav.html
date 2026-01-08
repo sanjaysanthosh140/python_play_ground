@@ -1,0 +1,64 @@
+{%load static%}
+<style>
+  @media (max-width: 1198px) {
+  .header .logo img {
+    max-height: 80px;  /* Reduce logo size */
+    position: fixed;
+    left: 20px;  /* Adjust position */
+    top: 10px;
+    margin-left: 0;  /* Remove redundant margin */
+  }
+}
+</style>
+
+<header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+      <a href="" class="logo d-flex align-items-center me-auto">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <img src="{% static 'assets/img/imatlogo-course2.png' %}" alt="" style="height: 90px; width: 110px;">
+        <!-- <img src="{% static 'assets/img/imatlogo-course2.png' %}" alt=""> -->
+
+        <!-- <h1 class="sitename"></h1> -->
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="{%url 'home'%}" class="{% if request.resolver_match.url_name == 'home' %} active {% endif %}">Home</a></li>
+          <li><a href="{%url 'about'%}" class="{% if request.resolver_match.url_name == 'about' %} active {% endif %}">About</a></li>
+          <li><a href="{%url 'course'%}" class="{% if request.resolver_match.url_name == 'course' %} active {% endif %}">Courses</a></li>
+           {% comment %} <li class="hide-on-large"><a href="{%url 'existing_student'%}" class="{% if request.resolver_match.url_name == 'existing_student' %} active {% endif %}">Existing Student</a></li> {% endcomment %}
+          <li><a href="{%url 'blog'%}" class="{% if request.resolver_match.url_name == 'blog' %} active {% endif %}">Blogs</a></li>
+          <li><a href="{%url 'contact'%}" class="{% if request.resolver_match.url_name == 'contact' %} active {% endif %}">Contact</a></li>
+          {% comment %} <li><a href="{%url 'payment'%}" class="{% if request.resolver_match.url_name == 'payment' %} active {% endif %}">Payment</a></li> {% endcomment %}
+          {% comment %} <li class="hide-on-large"><a href="{%url 'existing_student'%}" class="{% if request.resolver_match.url_name == 'existing_student' %} active {% endif %}">Sign In  <i class="fas fa-user-graduate"></i></a></li> {% endcomment %}
+
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+
+
+
+    </div>
+    <!--mobile view existing student-->
+{% comment %} <div class="existing-student-btn">
+  <a href="{% url 'existing_student' %}" class="btn">
+      <i class="fas fa-user-graduate"></i>Sign In
+  </a>
+</div>  {% endcomment %}
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+      {% for message in messages %}
+          Swal.fire({
+              icon: "{% if message.tags == 'success' %}success{% else %}error{% endif %}",
+              title: "{% if message.tags == 'success' %}Success{% else %}Error{% endif %}",
+              text: "{{ message }}",
+              confirmButtonColor: "#e32428"
+          });
+      {% endfor %}
+  });
+</script>
+  </header>
+
